@@ -1,0 +1,168 @@
+{
+  "format": "zhBeginner.backup.v1",
+  "exportedAt": "2026-12-02T16:25:14.672Z",
+  "state": {
+    "schemaVersion": 1,
+    "contentVersion": "1.0.0",
+    "revision": 11,
+    "settings": {
+      "dailyMinutes": 20,
+      "startDate": "2026-12-02",
+      "showPinyin": true,
+      "showMeaning": true,
+      "chineseFontSize": 34,
+      "selectedVoiceKey": "",
+      "speechRate": 0.75
+    },
+    "navigation": {
+      "lastLessonId": "w01-l01",
+      "lastSectionId": "w01-l01-practice"
+    },
+    "lessonProgress": {
+      "w01-l01": {
+        "startedAt": "2026-12-02T16:25:05.852Z",
+        "contentConfirmedAt": "2026-12-02T16:25:06.209Z",
+        "completedAt": "2026-12-02T16:25:08.217Z"
+      }
+    },
+    "assessmentProgress": {
+      "w01-l01-quiz": {
+        "latestScore": {
+          "correct": 2,
+          "total": 6
+        },
+        "bestScore": {
+          "correct": 5,
+          "total": 6
+        },
+        "attemptCount": 3
+      }
+    },
+    "reviewState": {
+      "v-4f60-597d": {
+        "vocabularyId": "v-4f60-597d",
+        "stage": 0,
+        "dueAt": "2026-12-02T16:35:10.605Z",
+        "lastReviewedAt": "2026-12-02T16:25:10.605Z",
+        "reviewCount": 1,
+        "lapseCount": 1,
+        "isDifficult": false
+      },
+      "v-4f60": {
+        "vocabularyId": "v-4f60",
+        "stage": 0,
+        "dueAt": "2025-12-31T17:00:00.000Z",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lapseCount": 0,
+        "isDifficult": false
+      },
+      "v-597d": {
+        "vocabularyId": "v-597d",
+        "stage": 0,
+        "dueAt": "2025-12-31T17:00:00.000Z",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lapseCount": 0,
+        "isDifficult": false
+      },
+      "v-6211": {
+        "vocabularyId": "v-6211",
+        "stage": 0,
+        "dueAt": "2025-12-31T17:00:00.000Z",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lapseCount": 0,
+        "isDifficult": false
+      },
+      "v-5f88": {
+        "vocabularyId": "v-5f88",
+        "stage": 0,
+        "dueAt": "2025-12-31T17:00:00.000Z",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lapseCount": 0,
+        "isDifficult": false
+      },
+      "v-4e5f": {
+        "vocabularyId": "v-4e5f",
+        "stage": 0,
+        "dueAt": "2025-12-31T17:00:00.000Z",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lapseCount": 0,
+        "isDifficult": false
+      },
+      "v-8c22-8c22": {
+        "vocabularyId": "v-8c22-8c22",
+        "stage": 0,
+        "dueAt": "2025-12-31T17:00:00.000Z",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lapseCount": 0,
+        "isDifficult": false
+      },
+      "v-518d-89c1": {
+        "vocabularyId": "v-518d-89c1",
+        "stage": 0,
+        "dueAt": "2025-12-31T17:00:00.000Z",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lapseCount": 0,
+        "isDifficult": false
+      }
+    },
+    "difficultVocabularyIds": [],
+    "practiceNotes": {
+      "w01-l01": {
+        "text": "<img src=x onerror=window.noteInjected=1> Tôi luyện chào hỏi.",
+        "rubric": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "updatedAt": "2026-12-02T16:25:11.752Z"
+      }
+    },
+    "activityLog": [
+      {
+        "id": "7944474f-dbc2-42e5-864f-42210294a8b1",
+        "occurredAt": "2026-12-02T16:25:07.449Z",
+        "localDate": "2026-12-02",
+        "type": "assessment",
+        "entityId": "w01-l01-quiz"
+      },
+      {
+        "id": "341e3bfd-da2a-403b-8590-c94f98e3d733",
+        "occurredAt": "2026-12-02T16:25:08.217Z",
+        "localDate": "2026-12-02",
+        "type": "assessment",
+        "entityId": "w01-l01-quiz"
+      },
+      {
+        "id": "f92c030e-340c-400b-930f-71e9c5a5ae38",
+        "occurredAt": "2026-12-02T16:25:09.334Z",
+        "localDate": "2026-12-02",
+        "type": "assessment",
+        "entityId": "w01-l01-quiz"
+      },
+      {
+        "id": "1b483548-1cc8-43cd-b2e0-344dc0c24ac1-v-4f60-597d",
+        "occurredAt": "2026-12-02T16:25:10.254Z",
+        "localDate": "2026-12-02",
+        "type": "freeReview",
+        "entityId": "v-4f60-597d"
+      },
+      {
+        "id": "d32c7557-ff4c-4eea-993f-48b45c8cb1e1-v-4f60-597d",
+        "occurredAt": "2026-12-02T16:25:10.605Z",
+        "localDate": "2026-12-02",
+        "type": "review",
+        "entityId": "v-4f60-597d"
+      }
+    ],
+    "historyTruncated": false,
+    "updatedAt": "2026-12-02T16:25:11.752Z"
+  }
+}

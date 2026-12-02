@@ -1,0 +1,12 @@
+{
+  "browser": "Google Chrome",
+  "version": "158.0.8127.89",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "mode": "headless; file://; offline",
+  "viewports": [
+    "1440x1000",
+    "360x800"
+  ],
+  "python": "3.11.9"
+}

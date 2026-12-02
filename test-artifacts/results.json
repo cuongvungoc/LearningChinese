@@ -1,0 +1,278 @@
+[
+  {
+    "name": "Content validator",
+    "status": "PASS"
+  },
+  {
+    "name": "Content inventory",
+    "status": "PASS"
+  },
+  {
+    "name": "Every question correct and incorrect by ID",
+    "status": "PASS"
+  },
+  {
+    "name": "Reordered options still grade",
+    "status": "PASS"
+  },
+  {
+    "name": "Duplicate tokens and alternate valid sequences",
+    "status": "PASS"
+  },
+  {
+    "name": "4/6 cannot pass, 5/6 passes exact threshold",
+    "status": "PASS"
+  },
+  {
+    "name": "No confirmation means no completion",
+    "status": "PASS"
+  },
+  {
+    "name": "First completion registers next local midnight once",
+    "status": "PASS"
+  },
+  {
+    "name": "Same attempt ID is idempotent",
+    "status": "PASS"
+  },
+  {
+    "name": "All remember stages and saturation",
+    "status": "PASS"
+  },
+  {
+    "name": "Forget resets and schedules ten minutes",
+    "status": "PASS"
+  },
+  {
+    "name": "Due snapshot and overdue count",
+    "status": "PASS"
+  },
+  {
+    "name": "Local day around UTC midnight",
+    "status": "PASS"
+  },
+  {
+    "name": "Streak today yesterday gap duplicates",
+    "status": "PASS"
+  },
+  {
+    "name": "Vietnamese normalization handles đ/Đ",
+    "status": "PASS"
+  },
+  {
+    "name": "Pinyin preserves ü and accepts v/u:",
+    "status": "PASS"
+  },
+  {
+    "name": "Valid backup roundtrip",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject versions, missing keys, unknown fields",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject invalid settings and impossible dates",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject unknown/prototype dynamic IDs",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject score overflow, best lower than latest, attempt zero",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject invalid timestamps and completion evidence",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject bad review state, log and notes",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject invalid JSON and five MiB overflow",
+    "status": "PASS"
+  },
+  {
+    "name": "History cap with unique event IDs",
+    "status": "PASS"
+  },
+  {
+    "name": "Storage failure keeps session export",
+    "status": "PASS"
+  },
+  {
+    "name": "Corruption preserved without implicit overwrite",
+    "status": "PASS"
+  },
+  {
+    "name": "Revision mismatch blocks write, sync resumes",
+    "status": "PASS"
+  },
+  {
+    "name": "Invalid import cannot mutate current storage",
+    "status": "PASS"
+  },
+  {
+    "name": "Search input HTML remains string in notes",
+    "status": "PASS"
+  },
+  {
+    "name": "Entire course completes with unique vocabulary and 24 weekly passes",
+    "status": "PASS"
+  },
+  {
+    "name": "Quota write failure warns and exports the in-memory update",
+    "status": "PASS"
+  },
+  {
+    "name": "Deleted external storage also blocks stale writes",
+    "status": "PASS"
+  },
+  {
+    "name": "Corrupt storage cannot replace another tab without checking original bytes",
+    "status": "PASS"
+  },
+  {
+    "name": "Domain regression suite",
+    "status": "PASS",
+    "detail": "34 domain assertions"
+  },
+  {
+    "name": "file:// startup offline",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "First learning flow and confirmation",
+    "status": "PASS",
+    "detail": "Opening does not complete; confirmation explicit; first quiz renders six questions."
+  },
+  {
+    "name": "4/6 stays incomplete; answers lock after confirmation",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "5/6 completes and reload restores",
+    "status": "PASS",
+    "detail": "5/6 completes, eight words registered, reload persists."
+  },
+  {
+    "name": "Retry preserves best and completed status without duplicate vocabulary",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Dictionary Chinese, pinyin, Vietnamese and ü variants; filters; safe search",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Empty due state; keyboard flip; free review leaves schedule unchanged",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Scheduled review snapshot; forget updates once then advances",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Keyboard sentence ordering, undo and ID grading",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Settings and notes persist; HTML-like notes remain text",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Invalid JSON, wrong version and oversized imports preserve state",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Export; cancel import/Escape; reset with backup; confirmed restore",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Dialog focus containment, Escape and focus return",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Two actual tabs detect stale state and sync",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Browser Back/Forward and invalid route fallback",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "360 px responsive screens without document overflow",
+    "status": "PASS",
+    "detail": "360 px viewport across nine views; screenshot captured."
+  },
+  {
+    "name": "Render every lesson",
+    "status": "PASS",
+    "detail": "All 72 lessons rendered in Chrome; every lesson contains dialogue and practice."
+  },
+  {
+    "name": "Actual blocked storage and absent speech API remain usable/exportable",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Actual damaged persisted storage is not overwritten; export works",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "English-only voice list cannot read Chinese",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Late Chinese voice arrival enables listen buttons",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Speech provider contract and controls",
+    "status": "PASS",
+    "detail": "Mocked provider: no autoplay; zh-CN preference; Hanzi payload; slow/normal; cancel."
+  },
+  {
+    "name": "Continue a distant lesson shows its actual week and title",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Local calendar addition across 23-hour and 25-hour days",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "Final course screen after all lessons and weekly tests pass",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "No runtime page errors in interaction suite",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "name": "No external network requests in offline file application",
+    "status": "PASS",
+    "detail": ""
+  }
+]
